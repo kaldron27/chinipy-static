@@ -1,1 +1,0 @@
-export{s as mockRequest}from"./genz-mock.BfpA3u_6.js";
