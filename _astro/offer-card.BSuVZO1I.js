@@ -1,0 +1,1 @@
+export{t as offerCard}from"./offer-card.Dh-in2-M.js";
