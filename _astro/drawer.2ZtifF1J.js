@@ -1,1 +1,0 @@
-export{i as mountDrawer}from"./drawer.D_dUKQ14.js";
