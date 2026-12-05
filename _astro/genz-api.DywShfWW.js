@@ -1,0 +1,1 @@
+export{y as fetchTypes}from"./genz-api.BE4EX1XR.js";
