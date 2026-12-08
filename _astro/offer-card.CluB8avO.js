@@ -1,0 +1,1 @@
+export{t as offerCard}from"./offer-card.BB4eysQ4.js";

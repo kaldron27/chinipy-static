@@ -1,0 +1,1 @@
+export{t as boardTrend}from"./trend-api.Dnx-7mwS.js";
