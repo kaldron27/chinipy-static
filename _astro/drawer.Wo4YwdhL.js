@@ -1,1 +1,0 @@
-export{i as mountDrawer}from"./drawer.BV2fv2-d.js";

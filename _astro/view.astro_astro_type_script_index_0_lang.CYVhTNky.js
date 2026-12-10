@@ -1,0 +1,1 @@
+import{t as e}from"./notices.rHxxB5Om.js";e();
