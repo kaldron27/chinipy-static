@@ -1,0 +1,1 @@
+export{t as offerCard}from"./offer-card.cvCbTJa1.js";
