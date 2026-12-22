@@ -1,0 +1,1 @@
+import{t as e}from"./notices.BuL40kbV.js";e();

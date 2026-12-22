@@ -1,0 +1,1 @@
+function e(e){let t=e.getHours();return t>=18||t<6?`night`:`day`}function t(t=typeof location>`u`?``:location.search,n=new Date){let r=new URLSearchParams(t).get(`time`);return r===`day`||r===`night`?r:e(n)}export{t};

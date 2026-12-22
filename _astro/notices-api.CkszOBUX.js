@@ -1,0 +1,1 @@
+var e=`https://app.chinipy.com/api/tarot`.replace(/\/+$/,``);export{e as t};

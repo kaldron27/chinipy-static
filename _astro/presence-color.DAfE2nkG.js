@@ -1,0 +1,1 @@
+var e=`chinipy:moonrise:color`;function t(){try{let t=localStorage.getItem(e);if(t!==null&&/^[0-5]$/.test(t))return Number(t);let n=255;for(;n>=252;)n=crypto.getRandomValues(new Uint8Array(1))[0];return n%=6,localStorage.setItem(e,String(n)),n}catch{return null}}export{t};

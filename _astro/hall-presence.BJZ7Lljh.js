@@ -1,0 +1,1 @@
+var e=``+new URL(`hall-presence.BDZ_fO-v.css`,import.meta.url).href;export{e as t};
