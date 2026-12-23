@@ -1,0 +1,1 @@
+var e=e=>{try{return e.matches(`:modal`)}catch{return!0}};export{e as t};
