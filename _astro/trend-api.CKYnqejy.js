@@ -1,0 +1,1 @@
+export{t as boardTrend}from"./trend-api.B5j0C3co.js";

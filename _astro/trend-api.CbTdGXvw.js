@@ -1,1 +1,0 @@
-export{t as boardTrend}from"./trend-api.Bx_s18Rd.js";

@@ -1,1 +1,0 @@
-import{t as e}from"./type-test.B-i2ETSB.js";e();
