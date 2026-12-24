@@ -1,1 +1,0 @@
-function e(e=``){let t=Number(new URLSearchParams(e).get(`flyspeed`));return Number.isFinite(t)&&t>=.05&&t<=4?t:.25}var t=(e,t,n=4)=>n>0&&e/t>n?e/n:t,n=`forest:go`,r=`forest:arrive`;export{e as i,n,t as r,r as t};
