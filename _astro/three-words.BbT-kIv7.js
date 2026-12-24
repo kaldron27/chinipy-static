@@ -1,0 +1,1 @@
+var e=`three_words`,t=`/moonrise/tarot/three-words/`,n=`problem_solving`,r=[{key:`want`,label:`바라는 것`},{key:`block`,label:`막는 것`},{key:`doing`,label:`지금 하는 것`}],i=[{key:`block`,label:`걸림돌`},{key:`check`,label:`알아볼 것`},{key:`step`,label:`이번 주 한 가지`}];export{e as a,t as i,n,r,i as t};

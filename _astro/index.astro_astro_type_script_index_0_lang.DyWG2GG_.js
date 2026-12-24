@@ -1,0 +1,1 @@
+import{t as e}from"./type-test.Cmu44uTT.js";e();
