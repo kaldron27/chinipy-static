@@ -1,1 +1,0 @@
-import{r as e,t}from"./mount.D42H4Kcz.js";import{n,t as r}from"./mount.jp0LZycJ.js";import{n as i,t as a}from"./boot.DWUM4Y8G.js";a(i),e(document.getElementById(`f3Screen`)),n(),t(document.getElementById(`f3Screen`)),r(document.getElementById(`f3Screen`));
