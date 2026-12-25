@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <!-- Back row: 3 tarot cards, one behind each segment -->
+  <g>
+    <rect x="14" y="34" width="38" height="62" rx="5" fill="#690CA5"/>
+    <rect x="18.5" y="38.5" width="29" height="53" rx="2.5" fill="none" stroke="#F3E9D2" stroke-width="2.5"/>
+    <circle cx="33" cy="58" r="5" fill="#FED73C"/>
+  </g>
+  <g>
+    <rect x="61" y="28" width="38" height="62" rx="5" fill="#690CA5"/>
+    <rect x="65.5" y="32.5" width="29" height="53" rx="2.5" fill="none" stroke="#F3E9D2" stroke-width="2.5"/>
+    <path d="M80 45 L82.2 50.8 L88 53 L82.2 55.2 L80 61 L77.8 55.2 L72 53 L77.8 50.8 Z" fill="#FED73C"/>
+  </g>
+  <g>
+    <rect x="108" y="34" width="38" height="62" rx="5" fill="#690CA5"/>
+    <rect x="112.5" y="38.5" width="29" height="53" rx="2.5" fill="none" stroke="#F3E9D2" stroke-width="2.5"/>
+    <circle cx="127" cy="58" r="5" fill="#FED73C"/>
+  </g>
+
+  <!-- Front: one continuous paper strip pinched/folded into 3 segments -->
+  <path d="M14,84 H51 L56.5,92 L62,84 H98 L103.5,92 L109,84 H146 A5,5 0 0 1 151,89 V121 A5,5 0 0 1 146,126 H109 L103.5,118 L98,126 H62 L56.5,118 L51,126 H14 A5,5 0 0 1 9,121 V89 A5,5 0 0 1 14,84 Z" fill="#F3E9D2" stroke="#4B2179" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Fold crease lines between the 3 segments -->
+  <line x1="56.5" y1="93" x2="56.5" y2="117" stroke="#4B2179" stroke-width="2.5" stroke-dasharray="4 3" stroke-linecap="round"/>
+  <line x1="103.5" y1="93" x2="103.5" y2="117" stroke="#4B2179" stroke-width="2.5" stroke-dasharray="4 3" stroke-linecap="round"/>
+
+  <!-- One phrase line in each of the 3 segments -->
+  <line x1="19" y1="105" x2="46" y2="105" stroke="#690CA5" stroke-width="5" stroke-linecap="round"/>
+  <line x1="67" y1="105" x2="93" y2="105" stroke="#690CA5" stroke-width="5" stroke-linecap="round"/>
+  <line x1="114" y1="105" x2="141" y2="105" stroke="#690CA5" stroke-width="5" stroke-linecap="round"/>
+</svg>
