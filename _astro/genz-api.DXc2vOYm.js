@@ -1,1 +1,0 @@
-export{y as fetchTypes}from"./genz-api.Cmy_Mi0l.js";
