@@ -1,0 +1,1 @@
+function e(e){let t=null,n=0,r=()=>{t||(t=e.querySelector(`:scope > .fsky`),t&&(n=t.offsetHeight,new ResizeObserver(([e])=>{n=e.contentRect.height}).observe(t)))};return{at(e){return r(),n?Math.min(1,Math.max(0,(e-n*.8)/(n*.2))):1},gone(){return r(),n*.8}}}function t(e,t){let n=t>=1?``:t.toFixed(3);e.style.opacity!==n&&(e.style.opacity=n)}export{e as n,t};
