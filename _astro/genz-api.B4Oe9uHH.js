@@ -1,1 +1,0 @@
-export{y as fetchTypes}from"./genz-api.Cgg10xu3.js";

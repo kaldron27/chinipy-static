@@ -1,0 +1,1 @@
+import{t as e}from"./boot.BWMqb94o.js";e();
