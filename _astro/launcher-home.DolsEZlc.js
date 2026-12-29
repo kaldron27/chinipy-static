@@ -1,1 +1,0 @@
-import{r as e}from"./analytics.V5LTf2um.js";import{t}from"./forest-back.CgEYU7Mt.js";function n(n,r){t();for(let t of document.querySelectorAll(`[data-launcher-home]`))t.addEventListener(`click`,()=>{for(let e of document.querySelectorAll(`dialog[open]`))e.close();r?.(),e(`launcher_home_click`,{app:n,from:t.dataset.launcherHome??``})})}export{n as t};

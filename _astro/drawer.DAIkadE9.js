@@ -1,1 +1,0 @@
-export{i as mountDrawer}from"./drawer.DR8lrQhi.js";
