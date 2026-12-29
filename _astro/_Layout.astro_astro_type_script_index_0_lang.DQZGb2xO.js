@@ -1,0 +1,1 @@
+import{t as e}from"./boot.SanYL-N1.js";e();

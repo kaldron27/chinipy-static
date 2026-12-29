@@ -1,0 +1,1 @@
+import{t as e}from"./type-test.CCoWys40.js";e();
