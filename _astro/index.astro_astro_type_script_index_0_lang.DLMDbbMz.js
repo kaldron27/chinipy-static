@@ -1,0 +1,1 @@
+import{t as e}from"./type-test.CGth_nCd.js";e();

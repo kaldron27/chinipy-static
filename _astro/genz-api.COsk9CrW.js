@@ -1,1 +1,0 @@
-export{y as fetchTypes}from"./genz-api.Dplexs7g.js";
