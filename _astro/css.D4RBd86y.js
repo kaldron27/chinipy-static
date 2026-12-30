@@ -1,0 +1,1 @@
+var e=``+new URL(`wear.Daf4SR65.css`,import.meta.url).href,t=()=>new Promise((t,n)=>{let r=document.createElement(`link`);r.rel=`stylesheet`,r.href=e,r.addEventListener(`load`,()=>t(),{once:!0}),r.addEventListener(`error`,()=>{r.remove(),n(Error(`wear.css`))},{once:!0}),document.head.append(r)});export{t as loadWearCss};
