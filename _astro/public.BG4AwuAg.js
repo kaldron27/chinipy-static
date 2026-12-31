@@ -1,0 +1,1 @@
+import{n as e}from"./recent-apps.ChBISNrp.js";import{t}from"./launcher-home.Bv3NR7DZ.js";e(`moonrise`,[`fortune`,`tarot`,`lune`]),t(`moonrise`);

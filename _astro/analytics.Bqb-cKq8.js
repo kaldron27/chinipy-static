@@ -1,0 +1,1 @@
+export{r as initAnalytics,a as track}from"./analytics.DKStQxYF.js";
