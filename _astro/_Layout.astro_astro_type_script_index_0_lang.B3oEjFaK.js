@@ -1,0 +1,1 @@
+import{t as e}from"./boot.B0zZ5iQh.js";import{n as t,t as n}from"./to-shop.yb9QTp_a.js";import{t as r}from"./watch-boot.Ds3v7Jj8.js";import{t as i}from"./parlor-seat.DPePAtL2.js";e([[`to-shop`,()=>{document.querySelector(`a[data-to-shop]`)&&n()}],[`to-seat`,()=>t()],[`watch`,()=>r()],[`parlor-seat`,()=>i()]]);

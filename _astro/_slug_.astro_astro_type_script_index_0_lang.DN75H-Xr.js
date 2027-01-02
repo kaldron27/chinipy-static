@@ -1,0 +1,1 @@
+import{a as e,r as t,s as n}from"./analytics.DKStQxYF.js";import"./share.CRtgNJ50.js";t({maskPath:n});var r=document.querySelector(`[data-card-page]`);r&&e(`card_page_view`,{card:r.dataset.cardPage});
