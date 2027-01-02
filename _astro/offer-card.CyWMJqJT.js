@@ -1,1 +1,0 @@
-export{t as offerCard}from"./offer-card.DPitu3-9.js";

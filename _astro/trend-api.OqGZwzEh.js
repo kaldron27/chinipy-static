@@ -1,1 +1,0 @@
-export{t as boardTrend}from"./trend-api.DIL2w96I.js";
